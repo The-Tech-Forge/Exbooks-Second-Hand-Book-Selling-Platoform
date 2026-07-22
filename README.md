@@ -13,55 +13,7 @@ Exbooks is a web application designed for buying and selling second-hand books. 
 - **Responsive Design**: Optimized for use on both desktop and mobile devices.
 - **Order Management**: Manage and track your book orders and sales.
 
-## Installation
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/anon576/Exbooks.git
-   ```
-
-2. **Navigate to the Project Directory:**
-   ```bash
-   cd Exbooks
-   ```
-
-3. **Set Up the Environment:**
-
-   Create a `.env` file in the root directory and add your configuration variables such as:
-
-   ```
-   DATABASE_URI=your_database_uri
-   SECRET_KEY=your_secret_key
-   ```
-
-4. **Install Dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-5. **Set Up the Database:**
-   ```bash
-   flask db upgrade
-   ```
-
-6. **Run the Application:**
-   ```bash
-   flask run
-   ```
-
-   The application will be available at `http://127.0.0.1:5000/`.
-
-## Configuration
-
-Ensure you have the required environment variables set up in your `.env` file. Adjust any configurations in `config.py` or similar configuration files as needed.
-
 ## Backend
-
-The backend for Maya is developed using [Backend Framework/Technology] (replace with the actual technology used). It handles data storage, user authentication, and communication with the Flutter frontend.
-
-### Repository
-
-- **GitHub Repository**: [Exbooks Backend](https://github.com/anon576/ExBooks_Backend)
 
 ## Usage
 
